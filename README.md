@@ -5,9 +5,9 @@
   </picture>
 </h1>
 
-Nine GCSE revision tutors, frozen at the 2026 exam year.
+Nine GCSE revision tutors, for whichever year the student sits.
 
-Revision tutors for students and parents rather than developers. Every tutor is pinned to the 2026 exam year in its name, description and metadata, and the set is frozen there: specifications change, so check a tutor against the current specification before relying on it for a later year.
+Revision tutors for students and parents rather than developers. The tutors work for whichever year the student sits, and send exam date questions to the exam board rather than answering from memory. The reference files describe the specifications as they stood in November 2026. Specifications, set texts and historic sites still change, so check a tutor against the current specification before relying on it.
 
 This is one of seven skill groups. [claude-skills](https://markpitt.dev/claude-skills/) lists them all and
 holds the shared tooling: validation, packaging, the evaluation harness and the TUI.
@@ -39,12 +39,18 @@ cp -r skills/<skill-name> ~/.claude/skills/    # personal, all projects
 cp -r skills/<skill-name> .claude/skills/      # this project only
 ```
 
-For Claude Desktop, zip the skill directory's contents and upload the zip under Settings,
-Capabilities, Skills:
+For Claude Desktop, zip the skill directory itself, so the zip holds `<skill-name>/SKILL.md`
+like the release zips do, and upload it under Settings, Capabilities, Skills:
 
 ```bash
-cd skills/<skill-name> && zip -r ../../<skill-name>.zip .
+cd skills && zip -r ../<skill-name>.zip <skill-name>
 ```
+
+## Independence
+
+This is my own project. It isn't made, endorsed or supported by Anthropic. Claude is a trademark
+of Anthropic. These tutors aren't affiliated with or endorsed by AQA, Pearson Edexcel, OCR, Eduqas
+or WJEC.
 
 ## Licence
 
